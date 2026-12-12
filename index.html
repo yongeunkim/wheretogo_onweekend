@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>크리스마스, 어디 가야하지?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="hero-deco" aria-hidden="true">❄ 🎄 ❄</p>
+    <h1>크리스마스, 어디 가야하지?</h1>
+    <p class="intro">사람 많고 정신없는 크리스마스 당일, 소중한 사람들과 특별한 추억을 쌓고 싶을때</p>
+  </header>
+
+  <main>
+    <section class="picker" aria-label="장소 고르기">
+      <div class="picker-row">
+        <h2>어느 지역으로 갈까요?</h2>
+        <div id="regions" class="chips" role="group" aria-label="지역"></div>
+      </div>
+      <div class="actions">
+        <button id="pick" class="btn-gift" type="button">🎁 이 지역에서 한 곳만 골라 주세요</button>
+        <button id="reset" class="btn-plain" type="button">다시 전체 보기</button>
+      </div>
+    </section>
+
+    <p id="status" class="status" aria-live="polite"></p>
+    <section id="cards" class="cards" aria-label="갈 만한 곳"></section>
+  </main>
+
+  <footer class="footer">장소 정보는 위키백과를 참고했어요. 방문 전 운영 정보는 꼭 확인해 주세요.</footer>
+
+  <script src="data/places.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
